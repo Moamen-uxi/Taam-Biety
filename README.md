@@ -72,4 +72,9 @@ This UI/UX case study documents the design process, including user research, mar
 <img width="1280" height="1169" alt="Survey ana" src="https://github.com/user-attachments/assets/9e4cef0b-a9f9-46ac-8ec0-4856739d9a13" />
 
 
+### 3. Interviews
+<img width="1312" height="1199" alt="User Interviews 1" src="https://github.com/user-attachments/assets/24a36357-cbee-455e-babb-e6dcad29a02f" />
+<img width="1312" height="1199" alt="User Interviews 2" src="https://github.com/user-attachments/assets/8dff1474-1d1c-4c56-9911-b08ec6deb877" />
+<img width="1312" height="1199" alt="User Interviews 3" src="https://github.com/user-attachments/assets/a57baa1f-3231-4a87-a928-ded7bb6e7b72" />
+
 
