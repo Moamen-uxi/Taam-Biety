@@ -1,4 +1,4 @@
-# 🍲 Ta'am Beity — UI/UX Case Study
+# 🍲 Ta'am Beity
 
 ## 📎 Project Name
 **Ta'am Beity (طعم بيتي)** — Home-Cooked Food Ordering Platform
