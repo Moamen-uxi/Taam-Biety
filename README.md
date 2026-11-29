@@ -14,6 +14,7 @@ This UI/UX case study documents the design process, including user research, mar
 3. **Mona Mahmoud**
 4. **Angham Atef**
 5. **Mohamed El-Beid**
+6. **Reta Wageh**
 
 ## 📎🎓 Instructor
 **Mohamed Kamar**
