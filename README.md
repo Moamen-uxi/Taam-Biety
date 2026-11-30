@@ -59,7 +59,7 @@ This UI/UX case study documents the design process, including user research, mar
 - Final UI/UX case study
 
 **Project Type:** UI/UX Design  
-**Team Size:** 5 Members  
+**Team Size:** 6 Members  
 **Instructor:** Mohamed Kamar
 
 Project Link:
