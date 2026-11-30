@@ -62,20 +62,6 @@ This UI/UX case study documents the design process, including user research, mar
 **Team Size:** 5 Members  
 **Instructor:** Mohamed Kamar
 
-
-## 🖼️ Case Study Preview
-
-### 1. Competitor Analysis
-<img width="1536" height="1024" alt="Competitor Analysis for Home Food Delivery" src="https://github.com/user-attachments/assets/e936deae-3a27-47b2-93cc-f51ab376b1dc" />
-
-
-### 2. Survey Analysis
-<img width="1280" height="1169" alt="Survey ana" src="https://github.com/user-attachments/assets/9e4cef0b-a9f9-46ac-8ec0-4856739d9a13" />
-
-
-### 3. Interviews
-<img width="1312" height="1199" alt="User Interviews 1" src="https://github.com/user-attachments/assets/24a36357-cbee-455e-babb-e6dcad29a02f" />
-<img width="1312" height="1199" alt="User Interviews 2" src="https://github.com/user-attachments/assets/8dff1474-1d1c-4c56-9911-b08ec6deb877" />
-<img width="1312" height="1199" alt="User Interviews 3" src="https://github.com/user-attachments/assets/a57baa1f-3231-4a87-a928-ded7bb6e7b72" />
-
+Project Link:
+https://www.figma.com/design/uaz8gRu5QImmdXSjF4wOfi/%D8%B7%D8%B9%D9%85-%D8%A8%D9%8A%D8%AA%D9%8A?node-id=10-2&t=20zrW56xf3KWu03q-1
 
