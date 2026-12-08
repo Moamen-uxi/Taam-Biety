@@ -62,6 +62,20 @@ This UI/UX case study documents the design process, including user research, mar
 **Team Size:** 6 Members  
 **Instructor:** Mohamed Kamar
 
-Project Link:
+**Project Link:**
 https://www.figma.com/design/uaz8gRu5QImmdXSjF4wOfi/%D8%B7%D8%B9%D9%85-%D8%A8%D9%8A%D8%AA%D9%8A?node-id=10-2&t=20zrW56xf3KWu03q-1
+
+**Documentation**
+[Taam-Beity-Design-Documentation.pdf](https://github.com/user-attachments/files/36008338/Taam-Beity-Design-Documentation.pdf)
+
+**Social Media Designs**
+
+<img width="1199" height="1312" alt="بوستر3_سوق_الأكلات_المنزلية_معدل" src="https://github.com/user-attachments/assets/77dff391-6fa6-4e29-b7b0-adcdbc2a8883" />
+
+<img width="1216" height="1294" alt="بوستر2_أكل_منزلي_حتى_بابك_معدل" src="https://github.com/user-attachments/assets/2c62a5e6-f4bc-49bb-9209-079f070ca246" />
+
+<img width="1212" height="1297" alt="بوستر1_بوابة_الأكل_المنزلي_معدل" src="https://github.com/user-attachments/assets/99470d8c-ccbe-45a5-a8cf-71da06ebacf6" />
+
+
+
 
