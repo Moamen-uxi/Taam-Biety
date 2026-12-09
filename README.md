@@ -70,11 +70,12 @@ https://www.figma.com/design/uaz8gRu5QImmdXSjF4wOfi/%D8%B7%D8%B9%D9%85-%D8%A8%D9
 
 **Social Media Designs**
 
-<img width="1199" height="1312" alt="بوستر3_سوق_الأكلات_المنزلية_معدل" src="https://github.com/user-attachments/assets/77dff391-6fa6-4e29-b7b0-adcdbc2a8883" />
+<img width="525" height="526" alt="image" src="https://github.com/user-attachments/assets/ba9713a4-c73c-46a1-ad3c-a380cc8e3e98" />
 
-<img width="1216" height="1294" alt="بوستر2_أكل_منزلي_حتى_بابك_معدل" src="https://github.com/user-attachments/assets/2c62a5e6-f4bc-49bb-9209-079f070ca246" />
+<img width="522" height="523" alt="image" src="https://github.com/user-attachments/assets/217509dc-76ab-4012-bffa-f7db6c761e80" />
 
-<img width="1212" height="1297" alt="بوستر1_بوابة_الأكل_المنزلي_معدل" src="https://github.com/user-attachments/assets/99470d8c-ccbe-45a5-a8cf-71da06ebacf6" />
+<img width="522" height="522" alt="image" src="https://github.com/user-attachments/assets/03aa99cc-6e3d-4f92-bde4-45382f38ef32" />
+
 
 
 
