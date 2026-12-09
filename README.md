@@ -66,7 +66,7 @@ This UI/UX case study documents the design process, including user research, mar
 https://www.figma.com/design/uaz8gRu5QImmdXSjF4wOfi/%D8%B7%D8%B9%D9%85-%D8%A8%D9%8A%D8%AA%D9%8A?node-id=10-2&t=20zrW56xf3KWu03q-1
 
 **Documentation**
-
+[Taam-Beity-Design-System-and-App-Design.pdf](https://github.com/user-attachments/files/36111495/Taam-Beity-Design-System-and-App-Design.pdf)
 
 **Social Media Designs**
 
